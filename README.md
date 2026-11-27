@@ -36,4 +36,5 @@ Most of my work is on private company projects, so this profile shows only a sma
 
 ## Connect
 
+- Portfolio: [chaudhari-tejas.vercel.app](https://chaudhari-tejas.vercel.app)
 - LinkedIn: [tejas-chaudhari-19735b2b0](https://www.linkedin.com/in/tejas-chaudhari-19735b2b0)
